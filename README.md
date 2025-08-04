@@ -1,5 +1,6 @@
 <!-- Banner -->
-![Deepika Banner](https://i.ibb.co/MBX59Ny/github-banner.png) <!-- Replace with your own banner link if needed -->
+![Deepika Banner](https://i.postimg.cc/TwzwWZtC/Chat-GPT-Image-Aug-4-2025-03-13-28-PM.png)
+>
 
 # Hi 👋, I'm Deepika S
 **Cybersecurity Enthusiast | Aspiring Full-Stack Developer | Problem Solver**
