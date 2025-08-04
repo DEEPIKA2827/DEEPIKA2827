@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi 👋, I'm Deepika S  
+**Cybersecurity Enthusiast | Aspiring Full-Stack Developer | Problem Solver**  
 
-<!--
-**DEEPIKA2827/DEEPIKA2827** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌱 I’m currently learning **Cybersecurity, DSA, and MERN Stack**  
+🔭 I’m working on **CVisionary - AI Resume Coach**  
+💬 Ask me about **Python, Web Security, Network Monitoring**  
+📫 Reach me at: **1DT23IC007@dsatm.edu.in**  
+🌐 [LinkedIn](https://www.linkedin.com/in/deepika-shekar-a6640b279/) | [GitHub](https://github.com/DEEPIKA2827)  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📊 GitHub Stats  
+![Deepika's GitHub Stats](https://github-readme-stats.vercel.app/api?username=DEEPIKA2827&show_icons=true&theme=radical)  
+
+### 🚀 Most Used Languages  
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=DEEPIKA2827&layout=compact&theme=radical)  
+
+![Profile Views](https://komarev.com/ghpvc/?username=DEEPIKA2827&color=blue)
