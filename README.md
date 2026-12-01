@@ -7,7 +7,7 @@
 <div align="center">
 
 <!-- ░░ HERO ░░ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=210&section=header&text=Deepika%20S&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20%26%20AI%20Developer%20%E2%80%A2%20B.E.%20CSE%20%2727&descAlignY=57&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=210&section=header&text=Deepika%20S&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%2FLLM%20Builder%20%E2%80%A2%20B.E.%20CSE%20%2727&descAlignY=57&descSize=18" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=7F5AF0&center=true&vCenter=true&width=680&lines=Full-Stack+%26+AI%2FLLM+Developer;Next.js+%C2%B7+TypeScript+%C2%B7+PostgreSQL+%C2%B7+FastAPI;CGPA+9.55+%C2%B7+B.E.+CSE+%40+DSATM;Open+to+SDE+roles+%26+internships" alt="Typing SVG" />
 
